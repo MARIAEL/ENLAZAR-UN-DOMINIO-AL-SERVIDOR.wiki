@@ -69,4 +69,3 @@ Y editamos el archivo del siguiente modo:
     </IfVersion>  
 </Directory>  
 ```
-
