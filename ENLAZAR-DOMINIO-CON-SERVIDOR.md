@@ -69,3 +69,15 @@ Y editamos el archivo del siguiente modo:
     </IfVersion>  
 </Directory>  
 ```
+
+###REINICIAR APACHE  
+
+Abrir con Putty la consola de acceso al servidor.  
+Ir a 
+ bitnami/apps/miweb/conf  
+y poner  
+
+```
+sudo /opt/bitnami/ctlscript.sh restart apache  
+```  
+
