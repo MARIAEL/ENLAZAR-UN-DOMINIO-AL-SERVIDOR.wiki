@@ -8,4 +8,4 @@ y ponemos en la línea 82 aprox. lo siguiente:
 
 ```
 $config->httpHosts = array('miweb.es', 'www.miweb.es');
-```
+```  
