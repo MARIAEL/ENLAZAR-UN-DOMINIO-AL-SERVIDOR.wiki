@@ -81,3 +81,7 @@ y poner
 sudo /opt/bitnami/ctlscript.sh restart apache  
 ```  
 
+###IR AL NAVEGADOR Y PONER NUEVO DOMINIO  
+
+miweb.es o www.miweb.es  
+
