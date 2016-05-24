@@ -28,8 +28,43 @@ Para ello vamos a /site/ y seleccionamos "visualización" -> mostrar archivos oc
 
 - Seleccionamos .htaccess -> acción -> editar y seleccionamos Sublime Text  
 
-  _Para configurado como predeterminado en Cyberduck ir a_ 
+  _Para configurado como predeterminado en Cyberduck ir a_   
   _Editar-> Preferencias-> Editor Externo-> seleccionar un editor por defecto-> Sublime Text-> usar el editor por defecto_  
 
+
+Sobre la línea 117 debe quedar así:  
+
+  # RewriteBase /
+  # RewriteBase /miweb/
+  # RewriteBase /~user/  
+
+
+**3.- Editamos el archivo miweb.conf**  
+
+Ir a home/bitnami/apps/miweb/conf  
+
+Y editamos el archivo del siguiente modo:  
+
+<VirtualHost *:80>
+    ServerAdmin mariel
+    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"
+    ServerName miweb.es
+</VirtualHost>
+<VirtualHost *:80>
+    ServerAdmin mariel
+    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"
+    ServerName www.miweb.es
+</VirtualHost>
+<Directory "/opt/bitnami/apps/miweb/htdocs">
+    Options Indexes MultiViews
+    AllowOverride All
+    <IfVersion < 2.3 >
+    Order allow,deny
+    Allow from all
+    </IfVersion>
+    <IfVersion >= 2.3>
+    Require all granted
+    </IfVersion>
+</Directory>
 
 
