@@ -9,3 +9,13 @@ y ponemos en la línea 82 aprox. lo siguiente:
 ```
 $config->httpHosts = array('miweb.es', 'www.miweb.es');
 ```  
+
+###SI NO SALEN FOTOS EN PÁGINA RECETAS  
+
+Hay que cambiar la url en el archivo ubicado en **scripts** llamado factories.js  
+
+```
+.factory('pw', function($http, $location) {
+
+	var webService = "http://"+$location.$$host+"/web-service/";
+```
