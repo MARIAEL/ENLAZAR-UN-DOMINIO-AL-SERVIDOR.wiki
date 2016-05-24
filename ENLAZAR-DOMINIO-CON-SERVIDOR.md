@@ -20,7 +20,9 @@ Vamos a home/bitnami/apps/miweb/htdocs/site/config.php
 
 **1.- Editamos el archivo config.php del modo siguiente:**  
 
+```
 $config->httpHosts = array('miweb.es', 'www.miweb.es');  
+```
 
 **2.- Editamos el archivo oculto .htaccess**  
 
@@ -44,7 +46,7 @@ Sobre la línea 117 debe quedar así:
 Ir a home/bitnami/apps/miweb/conf  
 
 Y editamos el archivo del siguiente modo:  
-
+```
 <VirtualHost *:80>  
     ServerAdmin mariel  
     DocumentRoot "/opt/bitnami/apps/miweb/htdocs"  
@@ -66,5 +68,5 @@ Y editamos el archivo del siguiente modo:
     Require all granted  
     </IfVersion>  
 </Directory>  
-
+```
 
