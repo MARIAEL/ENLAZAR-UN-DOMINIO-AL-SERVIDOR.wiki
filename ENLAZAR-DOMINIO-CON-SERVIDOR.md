@@ -34,9 +34,9 @@ Para ello vamos a /site/ y seleccionamos "visualización" -> mostrar archivos oc
 
 Sobre la línea 117 debe quedar así:  
 
-  # RewriteBase /
-  # RewriteBase /miweb/
-  # RewriteBase /~user/  
+  # RewriteBase /  
+  # RewriteBase /miweb/  
+  # RewriteBase /~user/    
 
 
 **3.- Editamos el archivo miweb.conf**  
@@ -45,26 +45,26 @@ Ir a home/bitnami/apps/miweb/conf
 
 Y editamos el archivo del siguiente modo:  
 
-<VirtualHost *:80>
-    ServerAdmin mariel
-    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"
-    ServerName miweb.es
-</VirtualHost>
-<VirtualHost *:80>
-    ServerAdmin mariel
-    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"
-    ServerName www.miweb.es
-</VirtualHost>
-<Directory "/opt/bitnami/apps/miweb/htdocs">
-    Options Indexes MultiViews
-    AllowOverride All
-    <IfVersion < 2.3 >
-    Order allow,deny
-    Allow from all
-    </IfVersion>
-    <IfVersion >= 2.3>
-    Require all granted
-    </IfVersion>
-</Directory>
+<VirtualHost *:80>  
+    ServerAdmin mariel  
+    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"  
+    ServerName miweb.es  
+</VirtualHost>  
+<VirtualHost *:80>  
+    ServerAdmin mariel  
+    DocumentRoot "/opt/bitnami/apps/miweb/htdocs"  
+    ServerName www.miweb.es  
+</VirtualHost>  
+<Directory "/opt/bitnami/apps/miweb/htdocs">  
+    Options Indexes MultiViews  
+    AllowOverride All  
+    <IfVersion < 2.3 >  
+    Order allow,deny  
+    Allow from all  
+    </IfVersion>  
+    <IfVersion >= 2.3>  
+    Require all granted  
+    </IfVersion>  
+</Directory>  
 
 
