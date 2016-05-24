@@ -28,7 +28,9 @@ Para ello vamos a /site/ y seleccionamos "visualización" -> mostrar archivos oc
 
 - Seleccionamos .htaccess -> acción -> editar y seleccionamos Sublime Text  
 
--que lo habremos configurado como predeterminado)
+  _Para configurado como predeterminado en Cyberduck ir a  _
+  _Editar-> Preferencias-> Editor Externo-> seleccionar un editor por defecto-> Sublime Text-> usar el editor por defecto  _
+
 
 
 
