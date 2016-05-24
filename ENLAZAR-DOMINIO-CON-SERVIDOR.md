@@ -18,5 +18,17 @@ Aparece la pantalla de Bitnami "CONGRATULATIONS"
 
 Vamos a home/bitnami/apps/miweb/htdocs/site/config.php  
 
+**1.- Editamos el archivo config.php del modo siguiente:**  
+
+$config->httpHosts = array('miweb.es', 'www.miweb.es');  
+
+**2.- Editamos el archivo oculto .htaccess**  
+
+Para ello vamos a /site/ y seleccionamos "visualización" -> mostrar archivos ocultos  
+
+- Seleccionamos .htaccess -> acción -> editar y seleccionamos Sublime Text  
+
+-que lo habremos configurado como predeterminado)
+
 
 
