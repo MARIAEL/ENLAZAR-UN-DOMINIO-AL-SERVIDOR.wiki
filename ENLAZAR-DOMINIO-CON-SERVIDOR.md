@@ -33,11 +33,11 @@ Para ello vamos a /site/ y seleccionamos "visualización" -> mostrar archivos oc
 
 
 Sobre la línea 117 debe quedar así:  
-
+```
   # RewriteBase /  
   # RewriteBase /miweb/  
   # RewriteBase /~user/    
-
+```
 
 **3.- Editamos el archivo miweb.conf**  
 
